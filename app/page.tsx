@@ -7,8 +7,6 @@ import {
   Flowforthsvg,
   RaycastIcon,
   NpmIcon,
-  ChurchkitIcon,
-  Parable,
 } from "@/components/icons";
 import Link from "next/link";
 import { Clock } from "lucide-react";
@@ -29,12 +27,6 @@ const projects = [
     svg: <NpmIcon className="h-3.5 w-3.5" />,
     title: "PCO NPM Package",
     link: "https://github.com/teharmond/planning-center-api",
-    status: "work-in-progress",
-  },
-  {
-    svg: <ChurchkitIcon className="h-3.5 w-3.5" />,
-    title: "churchkit",
-    link: "https://churchkit.io",
     status: "work-in-progress",
   },
 ];
@@ -111,18 +103,6 @@ export default async function Page() {
                     </div>
                   </a>
                 ))}
-              </div>
-
-              <p className="text-foreground/90 px-4 text-sm mt-4">
-                And here&apos;s a cool project a friend is working on.
-              </p>
-              <div className="flex flex-col px-2 w-full">
-                <a href="https://getparable.io/" target="_blank">
-                  <div className="flex cursor-pointer items-center gap-2 text-sm rounded-md p-1 px-2 font-medium transition-colors duration-200 hover:bg-blue-100 hover:text-blue-600">
-                    <Parable className="h-3.5 w-3.5" />
-                    Parable
-                  </div>
-                </a>
               </div>
             </div>
             <hr />
